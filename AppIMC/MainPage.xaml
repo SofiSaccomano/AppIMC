@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppIMC.MainPage"
+             BackgroundColor="{StaticResource Gray950}"
+             Padding="20">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="24">
+
+
+
+            <Label Text="Calculadora de IMC"
+                   FontFamily="MinhaFonte"
+                   FontSize="36"
+                   
+                   TextColor="{StaticResource White}"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Informe seu peso (kg)"
+                   FontFamily="MinhaFonte"
+                   FontSize="18"
+                   TextColor="{StaticResource Gray300}" />
+
+            <Entry x:Name="txt_peso"
+                   Placeholder="Ex: 70"
+                   FontFamily="MinhaFonte"
+                   Keyboard="Numeric"
+                   BackgroundColor="{StaticResource Gray900}"
+                   TextColor="{StaticResource White}"
+                   HeightRequest="50"
+                   Margin="0,0,0,10"
+                   HorizontalOptions="Fill" />
+
+            <Label Text="Informe sua altura (m)"
+                   FontFamily="MinhaFonte"
+                   FontSize="18"
+                   TextColor="{StaticResource Gray300}" />
+
+            <Entry x:Name="txt_altura"
+                   Placeholder="Ex: 1.75"
+                   FontFamily="MinhaFonte"
+                   Keyboard="Numeric"
+                   BackgroundColor="{StaticResource Gray900}"
+                   TextColor="{StaticResource White}"
+                   HeightRequest="50"
+                   Margin="0,0,0,10"
+                   HorizontalOptions="Fill" />
+
+            <Button Text="Calcular"
+                    Clicked="Button_Clicked"
+                    FontFamily="MinhaFonte"
+                    BackgroundColor="{StaticResource Primary}"
+                    TextColor="{StaticResource White}"
+                    FontAttributes="Bold"
+                    HeightRequest="50"
+                    HorizontalOptions="Fill" />
+
+
+
+            <Label Text="Resultado:"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   FontFamily="MinhaFonte"
+                   TextColor="{StaticResource White}"
+                   Margin="0,24,0,6" />
+
+            <Label x:Name="lbl_resultado"
+                   Text="Índice de Massa Corporal"
+                   FontFamily="MinhaFonte"
+                   FontSize="16"
+                   TextColor="{StaticResource Gray300}"
+                   HorizontalOptions="Center" />
+
+            <VerticalStackLayout Padding="16"
+                                 BackgroundColor="{StaticResource Gray900}"
+                                 Margin="0,24,0,0"
+                                 Spacing="8">
+
+                <Label Text="Classificações do IMC"
+                       FontAttributes="Bold"
+                       FontFamily="MinhaFonte"
+                       FontSize="18"
+                       TextColor="{StaticResource Primary}" 
+                       HorizontalOptions="Center" />
+
+                <Label Text="Abaixo de 18,50 = Abaixo do Peso"
+                       TextColor="{StaticResource Gray300}"
+                       FontFamily="MinhaFonte"/>
+                <Label Text="Entre 18,60 e 24,99 = Peso ideal (parabéns)"
+                       TextColor="{StaticResource Gray300}"
+                       FontFamily="MinhaFonte"/>
+                <Label Text="Entre 25 e 29,99 = Levemente acima do peso"
+                       TextColor="{StaticResource Gray300}"
+                       FontFamily="MinhaFonte"/>
+                <Label Text="Entre 30 e 34,99 = Obesidade Grau I"
+                       TextColor="{StaticResource Gray300}"
+                       FontFamily="MinhaFonte"/>
+                <Label Text="Entre 35 e 39,99 = Obesidade Grau II"
+                       TextColor="{StaticResource Gray300}"
+                       FontFamily="MinhaFonte"/>
+                <Label Text="Acima de 40 = Obesidade Grau III"
+                       TextColor="{StaticResource Gray300}"
+                       FontFamily="MinhaFonte"/>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
